@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TUGAS SEM 4\\KONSTRUKSI PERANGKAT LUNAK\\TP_MODUL4_103022400059\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF617BD-04DA-41EC-B100-3E7EDC35A885}|TP_MODUL4_103022400059\\TP_MODUL4_103022400059.csproj|d:\\tugas sem 4\\konstruksi perangkat lunak\\tp_modul4_103022400059\\tp_modul4_103022400059\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF617BD-04DA-41EC-B100-3E7EDC35A885}|TP_MODUL4_103022400059\\TP_MODUL4_103022400059.csproj|solutionrelative:tp_modul4_103022400059\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TUGAS SEM 4\\KONSTRUKSI PERANGKAT LUNAK\\TP_MODUL4_103022400059\\TP_MODUL4_103022400059\\Program.cs",
+              "RelativeDocumentMoniker": "TP_MODUL4_103022400059\\Program.cs",
+              "ToolTip": "D:\\TUGAS SEM 4\\KONSTRUKSI PERANGKAT LUNAK\\TP_MODUL4_103022400059\\TP_MODUL4_103022400059\\Program.cs",
+              "RelativeToolTip": "TP_MODUL4_103022400059\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T10:19:59.024Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
