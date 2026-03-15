@@ -28,5 +28,40 @@ class Program
         KodePos kodePos = new KodePos();
 
         Console.WriteLine(kodePos.GetKodePos("Wates"));
+
+        DoorMachine pintu = new DoorMachine();
+
+        pintu.BukaPintu();
+        pintu.KunciPintu();
+
+    }
+}
+
+public class DoorMachine
+{
+    private string state;
+
+    public DoorMachine()
+    {
+        state = "Terkunci";
+        Console.WriteLine("Pintu terkunci");
+    }
+
+    public void BukaPintu()
+    {
+        if (state == "Terkunci")
+        {
+            state = "Terbuka";
+            Console.WriteLine("Pintu tidak terkunci");
+        }
+    }
+
+    public void KunciPintu()
+    {
+        if (state == "Terbuka")
+        {
+            state = "Terkunci";
+            Console.WriteLine("Pintu terkunci");
+        }
     }
 }
